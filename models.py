@@ -111,7 +111,7 @@ class Transformer(nn.Module):
             h = self.norm2(h + self.pwff(h))
         return h
 
-class LIMUBertModel4Pretrain(nn.Module):
+class TransformerForMaskedPretraining(nn.Module):
 
     def __init__(self, cfg, output_embed=False):
         super().__init__()

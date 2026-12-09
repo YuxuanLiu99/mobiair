@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/README.md
+!/THIRD_PARTY_NOTICES.txt
 !/requirements.txt
 !/run_demo.py
 !/SSL_pretrain.py
@@ -18,9 +19,3 @@
 !/config/pretrain.json
 !/config/regression.json
 !/config/train.json
-
-!/licenses/
-/licenses/*
-!/licenses/LIMU-BERT-Public.txt
-!/licenses/PyTorch-Tutorials.txt
-!/licenses/UvA-DL-Notebooks.txt

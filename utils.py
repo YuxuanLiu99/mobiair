@@ -349,7 +349,7 @@ class TimeseriesDataset(torch.utils.data.Dataset):
         return self.X[index:index+self.seq_len]
     # , self.y[index:index+self.seq_len]
 
-class LIBERTDataset4Pretrain(Dataset): 
+class MaskedWindowDataset(Dataset):
     """ Load sentence pair (sequential or random order) from corpus """
     def __init__(self, data, pipeline=[]):
         super().__init__()

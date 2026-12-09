@@ -8,7 +8,7 @@ from torch.utils.data import DataLoader
 from config import CONFIG_DIR, MaskConfig, TrainConfig
 from models import Net
 from train import Trainer, setup_cpu
-from utils import LIBERTDataset4Pretrain, Preprocess4Mask, TimeseriesDataset, WINDOW_SIZE, read_features
+from utils import MaskedWindowDataset, Preprocess4Mask, TimeseriesDataset, WINDOW_SIZE, read_features
 
 
 def masked_loss(model, batch):
@@ -23,7 +23,7 @@ def pretrain(data_dir, run_dir, epochs):
 
     def make_loader(split):
         windows = TimeseriesDataset(read_features(data_dir, split), seq_len=WINDOW_SIZE)
-        dataset = LIBERTDataset4Pretrain(windows, pipeline=[Preprocess4Mask(mask)])
+        dataset = MaskedWindowDataset(windows, pipeline=[Preprocess4Mask(mask)])
         return DataLoader(dataset, batch_size=cfg.batch_size)
 
     train_loader = make_loader("pretrain")
