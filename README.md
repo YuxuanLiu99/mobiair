@@ -1,6 +1,6 @@
 # MobiAir — City-Scale Fine-Grained Air Quality Sensing Systems
 
-MobiAir uses vehicle-mounted sensors and AirBERT to estimate pollutant concentrations for city-scale, fine-grained air quality monitoring. The published evaluation covers volatile organic compounds (VOC), particulate matter (PM₂.₅ and PM₁₀), nitrogen dioxide (NO₂), sulfur dioxide (SO₂), carbon monoxide (CO), and ozone (O₃). [MobiSys 2024 paper](https://doi.org/10.1145/3643832.3661872) · [Multi-pollutant evaluation, §7.4.1 and Fig. 13(a)](https://www.cs.cmu.edu/~jingaox/assets/pdf/papers/mobisys24_mobiair.pdf#page=10)
+MobiAir uses vehicle-mounted sensors and AirBERT to estimate pollutant concentrations for city-scale, fine-grained air quality monitoring. The published evaluation covers volatile organic compounds (VOC), particulate matter (PM₂.₅ and PM₁₀), nitrogen dioxide (NO₂), sulfur dioxide (SO₂), carbon monoxide (CO), and ozone (O₃). [MobiSys 2024 paper](https://doi.org/10.1145/3643832.3661872)
 
 The runnable example in this repository demonstrates VOC estimation with synthetic data. The encoder learns to reconstruct masked VOC readings from 20-sample windows of VOC and speed. It then produces a 36-dimensional embedding per sample, which a supervised linear head uses to estimate the reference VOC reading.
 
