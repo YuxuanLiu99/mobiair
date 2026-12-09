@@ -1,6 +1,8 @@
 # MobiAir — City-Scale Fine-Grained Air Quality Sensing Systems
 
-This repository demonstrates the VOC modeling pipeline from MobiAir. The encoder learns to reconstruct masked VOC readings from 20-sample windows of VOC and speed. It then produces a 36-dimensional embedding per sample, which a supervised linear head uses to estimate the reference VOC reading.
+MobiAir uses vehicle-mounted sensors and AirBERT to estimate pollutant concentrations for city-scale, fine-grained air quality monitoring. The published evaluation covers volatile organic compounds (VOC), particulate matter (PM₂.₅ and PM₁₀), nitrogen dioxide (NO₂), sulfur dioxide (SO₂), carbon monoxide (CO), and ozone (O₃). [MobiSys 2024 paper](https://doi.org/10.1145/3643832.3661872) · [Multi-pollutant evaluation, §7.4.1 and Fig. 13(a)](https://www.cs.cmu.edu/~jingaox/assets/pdf/papers/mobisys24_mobiair.pdf#page=10)
+
+The runnable example in this repository demonstrates VOC estimation with synthetic data. The encoder learns to reconstruct masked VOC readings from 20-sample windows of VOC and speed. It then produces a 36-dimensional embedding per sample, which a supervised linear head uses to estimate the reference VOC reading.
 
 ## Run the CPU demo
 
@@ -35,9 +37,3 @@ python SL_train.py --data-dir example-csvs --run-dir runs/local --epochs 25
 ```
 
 Evaluation averages the overlapping window predictions for each sample, including the trailing samples, and compares those averages with the reference series. The synthetic metrics verify that the pipeline executes. Field performance requires evaluation on the original measurements.
-
-## Third-party code
-
-The model and data helpers in `models.py`, `utils.py`, and `config.py` include code adapted from [LIMU-BERT-Public](https://github.com/dapowan/LIMU-BERT-Public). The attention and positional encoding in `models.py` include code adapted from [UvA Deep Learning Tutorial 6](https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/tutorial6/Transformers_and_MHAttention.html). The UvA tutorial credits [PyTorch Tutorials](https://docs.pytorch.org/tutorials/beginner/transformer_tutorial.html) for the positional encoding.
-
-The original license notices for [LIMU-BERT-Public](licenses/LIMU-BERT-Public.txt), [UvA DL Notebooks](licenses/UvA-DL-Notebooks.txt), and [PyTorch Tutorials](licenses/PyTorch-Tutorials.txt) are included with this repository.
