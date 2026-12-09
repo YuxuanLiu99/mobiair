@@ -1,4 +1,4 @@
-# MobiAir — City-Scale Fine-Grained Air Quality Sensing Systems
+# MobiAir: Unleashing Sensor Mobility for City-scale and Fine-grained Air-Quality Monitoring with AirBERT
 
 MobiAir uses vehicle-mounted sensors and AirBERT to estimate pollutant concentrations for city-scale, fine-grained air quality monitoring. The published evaluation covers volatile organic compounds (VOC), particulate matter (PM₂.₅ and PM₁₀), nitrogen dioxide (NO₂), sulfur dioxide (SO₂), carbon monoxide (CO), and ozone (O₃). [MobiSys 2024 paper](https://doi.org/10.1145/3643832.3661872)
 
@@ -37,3 +37,27 @@ python SL_train.py --data-dir example-csvs --run-dir runs/local --epochs 25
 ```
 
 Evaluation averages the overlapping window predictions for each sample, including the trailing samples, and compares those averages with the reference series. The synthetic metrics verify that the pipeline executes. Field performance requires evaluation on the original measurements.
+
+## Citation
+
+If you use MobiAir in your research, please cite the [MobiSys 2024 paper](https://doi.org/10.1145/3643832.3661872).
+
+```bibtex
+@inproceedings{liu2024mobiair,
+  author    = {Liu, Yuxuan and Wang, Haoyang and Man, Fanhang and
+               Xu, Jingao and Dang, Fan and Liu, Yunhao and
+               Zhang, Xiao-Ping and Chen, Xinlei},
+  title     = {{MobiAir}: Unleashing Sensor Mobility for City-scale and Fine-grained Air-Quality Monitoring with {AirBERT}},
+  booktitle = {Proceedings of the 22nd Annual International Conference on Mobile Systems, Applications and Services},
+  series    = {MobiSys '24},
+  year      = {2024},
+  pages     = {223--236},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3643832.3661872},
+  url       = {https://doi.org/10.1145/3643832.3661872}
+}
+```
+
+## License
+
+The original code in this repository is licensed under the [MIT License](LICENSE) by Yuxuan Liu. Third-party code is covered by the license notices in the relevant source files.
