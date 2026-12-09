@@ -60,4 +60,4 @@ If you use MobiAir in your research, please cite the [MobiSys 2024 paper](https:
 
 ## License
 
-The original code in this repository is licensed under the [MIT License](LICENSE) by Yuxuan Liu. Third-party code is covered by the license notices in the relevant source files.
+The original code in this repository is licensed under the [MIT License](LICENSE). Third-party code is covered by the license notices in the relevant source files.
