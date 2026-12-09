@@ -1,0 +1,26 @@
+# Allow only the files needed to reproduce the synthetic demo.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/run_demo.py
+!/SSL_pretrain.py
+!/embedding.py
+!/SL_train.py
+!/train.py
+!/models.py
+!/utils.py
+!/config.py
+
+!/config/
+/config/*
+!/config/mask.json
+!/config/pretrain.json
+!/config/regression.json
+!/config/train.json
+
+!/licenses/
+/licenses/*
+!/licenses/LIMU-BERT-Public.txt
+!/licenses/PyTorch-Tutorials.txt
+!/licenses/UvA-DL-Notebooks.txt

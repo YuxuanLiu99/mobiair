@@ -1,0 +1,6 @@
+{
+    "mask_ratio": 0.4,
+    "mask_alpha": 6,
+    "max_gram": 15,
+    "mask_prob": 0.8
+}
