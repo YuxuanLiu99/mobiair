@@ -2,7 +2,6 @@
 /*
 !/.gitignore
 !/README.md
-!/THIRD_PARTY_NOTICES.txt
 !/requirements.txt
 !/run_demo.py
 !/SSL_pretrain.py
